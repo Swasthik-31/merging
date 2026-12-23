@@ -10,7 +10,9 @@ public class Car extends Vechile {
 	}
 
 	void move() {
-		System.out.println("child class");
+		
+        System.out.println("child class");
+        System.out.println("updated code in f3.java ");
 		System.out.println(this.color);
 		System.out.println(this.companyName);
 		System.out.println(this.carname);
